@@ -65,11 +65,13 @@ This works on any machine, with no millisecond numbers to tune.
 
 ## Install
 
+Not on npm yet. From GitHub:
+
 ```sh
-npm i -D big-oh-no
+npm i -D github:Deepanjal-s/big-oh-no
 ```
 
-Node 18 or later. No dependencies.
+This builds the package during the install, which needs Node 22 or later. The built package runs on Node 18 or later and has no dependencies.
 
 ## Usage
 
